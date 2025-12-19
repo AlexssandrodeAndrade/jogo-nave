@@ -1,0 +1,36 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Joguinho de Nave Espacial</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <header class="hud">
+        <div class="hud__item">Pontos: <strong id="score">0</strong></div>
+        <div class="hud__item">Vidas: <strong id="lives">3</strong></div>
+      </header>
+
+      <section class="stage">
+        <canvas id="game" width="480" height="640" aria-label="Jogo de nave espacial"></canvas>
+
+        <div class="overlay" id="overlay" hidden>
+          <div class="card">
+            <h1 id="overlayTitle">Game Over</h1>
+            <p id="overlayText">Pressione <strong>Enter</strong> para reiniciar.</p>
+            <button id="btnRestart" type="button">Reiniciar</button>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="hud__item hint">Mover: A/D ou setas esquerda/direita - Tiro: Espaco - Pausar: P</div>
+        By - Alexssandro
+      </footer>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>

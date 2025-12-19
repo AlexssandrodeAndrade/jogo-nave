@@ -1,0 +1,106 @@
+﻿:root {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: skyblue;
+  color: black;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+.wrap {
+  min-height: 100vh;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+}
+.hud {
+  display: flex;
+  gap: 16px;
+  font-size: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+  text-align: center;
+  align-items: center;
+}
+.hud__item strong {
+  color: greenyellow;
+}
+
+/* Balão de dicas */
+.hint {
+  flex: 1 1 100%;
+  max-width: 780px;
+  background: rgba(255, 255, 255, 0.94);
+  color: #102433;
+  border: 1px solid #d3dde9;
+  border-radius: 10px;
+  padding: 12px 14px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+  line-height: 1.35;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-align: center;
+}
+.hint::before {
+  content: "Dicas:";
+  display: inline;
+  font-size: 13px;
+  font-weight: 700;
+  color: #667686;
+  letter-spacing: 0.03em;
+}
+
+.stage {
+  position: relative;
+  align-self: center;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+canvas#game {
+  display: block;
+  background: radial-gradient(ellipse at 50% 30%, black 0%, black 55%, black 100%);
+}
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  backdrop-filter: blur(3px);
+}
+.overlay[hidden] {
+  display: none;
+}
+.card {
+  background: rgba(10, 14, 24, 0.9);
+  color: lavender;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 20px 24px;
+  text-align: center;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+}
+.card h1 {
+  margin: 0 0 8px;
+  font-size: 22px;
+}
+.card button {
+  margin-top: 10px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  background: skyblue;
+  color: black;
+  font-weight: 600;
+  cursor: pointer;
+}
+.footer {
+  font-size: 13px;
+  color: darkslategray;
+  text-align: center;
+}
